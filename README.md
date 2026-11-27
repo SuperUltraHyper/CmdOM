@@ -1,6 +1,7 @@
 # CmdOM
 
 Hold ⌘, shortcuts pop. For macOS.
+
 Cmd-O-Matic (CmdOM) shows the menu shortcuts for the active macOS app. It runs on macOS 13 or later.
 
 ![CmdOM shortcut overlay](./sample.png)
