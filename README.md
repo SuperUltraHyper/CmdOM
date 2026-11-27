@@ -8,6 +8,7 @@ Cmd-O-Matic (CmdOM) shows the menu shortcuts for the active macOS app. It runs o
 ## Installation and usage
 
 1. Download `CmdOM-1.0.0.dmg`. Open the DMG, drag `CmdOM.app` to Applications, and launch it.
+   If macOS says Apple cannot check CmdOM for malicious software, click **Done**. Go to **System Settings → Privacy & Security → Open Anyway**, then confirm.
 2. Open the CmdOM menu bar menu to check **Accessibility** and **Input Monitoring**. Click each item to grant permission in System Settings. If CmdOM is missing from the list, add `CmdOM.app` from the location you launched it from. Quit and reopen CmdOM if macOS asks you to.
 3. Hold either `⌘` key (default 0.55s). The overlay closes when you release Command or press another key as part of a shortcut.
 4. To keep the overlay open after releasing Command, press `⌃⇧/` or choose **Show Current App Shortcuts** from the menu bar menu. Press the same shortcut or click the close button to dismiss it. With Input Monitoring enabled, you can also press `Esc`.
@@ -34,6 +35,7 @@ Cmd-O-Matic(CmdOM)은 현재 macOS 앱의 메뉴 단축키를 보여 주는 앱�
 ## 설치와 사용
 
 1. `CmdOM-1.0.0.dmg`를 내려받습니다. DMG를 열고 `CmdOM.app`을 응용 프로그램 폴더로 드래그한 뒤 실행합니다.
+   Apple에서 CmdOM에 악성 소프트웨어가 있는지 확인할 수 없다는 경고가 뜨면 **완료**를 누릅니다. **시스템 설정 → 개인정보 보호 및 보안 → 그래도 열기**를 선택한 뒤 확인합니다.
 2. Mac 메뉴 막대의 CmdOM 아이콘에서 **손쉬운 사용**과 **입력 모니터링**의 ON/OFF 상태를 확인합니다. 각 항목을 클릭하고 시스템 설정에서 CmdOM을 허용합니다. 목록에 앱이 없으면 실행한 위치의 `CmdOM.app`을 추가합니다. macOS가 재실행을 요구하면 앱을 종료하고 다시 엽니다.
 3. 왼쪽 또는 오른쪽 `⌘`를 길게 누릅니다(기본 0.55초). `⌘`를 놓거나 다른 키와 조합해 누르면 오버레이가 닫힙니다.
 4. `⌘`를 놓은 뒤에도 목록을 열어 두려면 `⌃⇧/`를 누르거나 메뉴 막대에서 **현재 앱 단축키 보기**를 선택합니다. 같은 단축키나 오버레이의 닫기 버튼으로 닫습니다. 입력 모니터링이 켜져 있으면 `Esc`로도 닫을 수 있습니다.
